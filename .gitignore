@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+node_modules/.tmp
+
+# Скриншоты превью из Claude (не часть проекта)
+Claude outputs/

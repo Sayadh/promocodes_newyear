@@ -1,0 +1,45 @@
+:root {
+  /* Night */
+  --bg-0: #060b17;
+  --bg-1: #0b1428;
+  --bg-2: #132042;
+  --bg-3: #1b2b55;
+
+  /* Champagne gold */
+  --gold-1: #f6e7c1;
+  --gold-2: #e5c789;
+  --gold-3: #c9a25a;
+  --gold-4: #8f6b2c;
+  --gold-grad: linear-gradient(135deg, #f8ebc6 0%, #e2c27f 38%, #b98d43 62%, #f1dca6 100%);
+
+  /* Paper */
+  --paper: #fbf7ef;
+  --paper-2: #f4ecdc;
+  --ink: #111b33;
+  --ink-2: #3f4a66;
+  --ink-3: #6b7590;
+  --line: rgba(17, 27, 51, 0.1);
+  --offer: #7a1f2e; /* wine accent */
+  --wax: #8e2232;
+
+  --on-dark: #eef0f7;
+  --on-dark-2: rgba(238, 240, 247, 0.72);
+  --on-dark-3: rgba(238, 240, 247, 0.48);
+
+  --font-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-body:
+    'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 28px;
+
+  --shadow-card:
+    0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 24px 48px -24px rgba(0, 0, 0, 0.65),
+    0 8px 16px -8px rgba(0, 0, 0, 0.4);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --page-x: clamp(16px, 4.5vw, 32px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}

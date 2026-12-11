@@ -1,0 +1,23 @@
+import { describe, expect, it } from 'vitest'
+import { DAYS, GIFTS, keepTogether, pluralize } from '../format'
+
+describe('pluralize', () => {
+  it.each([
+    [1, 'подарок'],
+    [2, 'подарка'],
+    [5, 'подарков'],
+    [11, 'подарков'],
+    [12, 'подарков'],
+    [21, 'подарок'],
+    [22, 'подарка'],
+  ])('%i → %s', (n, word) => expect(pluralize(n, GIFTS)).toBe(word))
+
+  it('days', () => expect(pluralize(60, DAYS)).toBe('дней'))
+})
+
+describe('keepTogether', () => {
+  it('binds thousands and units with NBSP', () => {
+    expect(keepTogether('стоимостью 5 000 ₽')).toBe('стоимостью 5 000 ₽')
+    expect(keepTogether('Пицца 30 см')).toBe('Пицца 30 см')
+  })
+})
