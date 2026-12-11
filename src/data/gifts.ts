@@ -185,4 +185,10 @@ export const gifts: Gift[] = [
       { text: 'г. Раменское, ул. Гурьева, д. 27', details: 'ТЦ «Антей»' },
     ],
   },
+  {
+    id: 'koriandr',
+    category: 'Студия йоги',
+    partner: 'КОРИАНДР',
+    logo: './logos/koriandr.webp',
+  },
 ]
