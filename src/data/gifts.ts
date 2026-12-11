@@ -191,4 +191,30 @@ export const gifts: Gift[] = [
     partner: 'КОРИАНДР',
     logo: './logos/koriandr.webp',
   },
+  {
+    id: 'hate-hats',
+    category: 'Барбершоп',
+    partner: 'HATE HATS',
+    logo: './logos/hate-hats.webp',
+    offer: 'Скидка 1000 ₽ на первое посещение',
+  },
+  {
+    id: 'atmosfera',
+    category: 'Салон красоты',
+    partner: 'АТМОСФЕРА',
+    logo: './logos/atmosfera.webp',
+    offer: '−15% на первое посещение',
+  },
+  {
+    id: 'avangard-motors',
+    category: 'Автосалон',
+    partner: 'Авангард Моторс',
+    logo: './logos/avangard-motors.webp',
+  },
+  {
+    id: 'locals',
+    category: 'Кофейня',
+    partner: 'ЛОКАЛС',
+    logo: './logos/locals.webp',
+  },
 ]
