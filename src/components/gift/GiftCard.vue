@@ -51,7 +51,6 @@ const hasBottom = computed(
       <GiftHeader
         :heading-id="headingId"
         :partner="gift.partner"
-        :category="gift.category"
         :logo="gift.logo"
         :logo-fit="gift.logoFit"
         :number="view.number"

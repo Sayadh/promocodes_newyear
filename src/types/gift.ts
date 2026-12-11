@@ -36,8 +36,6 @@ export interface Gift {
   id: string
   /** Название партнёра */
   partner: string
-  /** Категория над названием: «Ресторан» */
-  category?: string
   /** Круглый логотип: путь от public/ ('./logos/x.webp') или URL. Если нет — блок логотипа не показывается */
   logo?: string
   /**

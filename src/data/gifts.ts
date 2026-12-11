@@ -4,7 +4,6 @@ import type { Gift } from '@/types/gift'
 export const gifts: Gift[] = [
   {
     id: 'yunomi',
-    category: 'Ресторан',
     partner: 'Юноми',
     logo: './logos/yunomi.webp',
     image: {
@@ -23,7 +22,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'maradi',
-    category: 'Ресторан',
     partner: 'Маради',
     logo: './logos/maradi.webp',
     image: {
@@ -42,7 +40,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'milana-pizza',
-    category: 'Пиццерия',
     partner: 'Милана',
     logo: './logos/milana-pizza.webp',
     image: {
@@ -66,7 +63,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'milana-chefs',
-    category: 'Ресторан',
     partner: 'Милана Шефс',
     logo: './logos/milana-chefs.webp',
     image: {
@@ -87,7 +83,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'keratin-glossy',
-    category: 'Студия волос',
     partner: 'KERATIN GLOSSY',
     logo: './logos/keratin-glossy.webp',
     offer: 'Авторский уход для волос стоимостью 5 000 ₽ — в подарок',
@@ -106,7 +101,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'mixfit',
-    category: 'Фитнес-клуб 24/7',
     partner: 'MIXFIT',
     logo: './logos/mixfit.webp',
     offer: '7 дней фитнеса в подарок',
@@ -129,7 +123,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'colizeum',
-    category: 'Киберспортивная арена',
     partner: 'COLIZEUM',
     logo: './logos/colizeum.webp',
     offer: '1 час игры бесплатно',
@@ -139,7 +132,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'rammafia',
-    category: 'Клуб игры «Мафия»',
     partner: 'РамМафия',
     logo: './logos/rammafia.webp',
     offer: 'Бесплатная игра для команды до 12 человек',
@@ -155,7 +147,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'tochka-opory',
-    category: 'Студия пилатес',
     partner: 'ТОЧКА ОПОРЫ',
     logo: './logos/tochka-opory.svg',
     logoFit: 'contain',
@@ -169,7 +160,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'sletat',
-    category: 'Туристическое агентство',
     partner: 'Слетать.ру',
     offer: 'Скидка до 5 000 ₽ на путешествие',
     description: 'Туристическое агентство дарит участникам розыгрыша скидку на путешествие!',
@@ -180,7 +170,6 @@ export const gifts: Gift[] = [
   },
   {
     id: 'cvetodivo',
-    category: 'Цветочный магазин',
     partner: 'Цветодиво',
     logo: './logos/cvetodivo.webp',
     offer: 'Скидка 10% на букеты и цветы',
