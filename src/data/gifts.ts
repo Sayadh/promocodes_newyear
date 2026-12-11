@@ -149,7 +149,6 @@ export const gifts: Gift[] = [
     id: 'tochka-opory',
     partner: 'ТОЧКА ОПОРЫ',
     logo: './logos/tochka-opory.svg',
-    logoFit: 'contain',
     offer: '4 групповые тренировки на реформере в подарок',
     description: 'При покупке абонемента на 4 групповые тренировки на реформере.',
     addresses: ['г. Раменское, ул. Красноармейская, 25'],
