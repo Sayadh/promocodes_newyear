@@ -217,4 +217,22 @@ export const gifts: Gift[] = [
     partner: 'ЛОКАЛС',
     logo: './logos/locals.webp',
   },
+  {
+    id: 'selfpub',
+    category: 'Паб с системой самостоятельного налива',
+    partner: 'Селфпаб',
+    logo: './logos/selfpub.webp',
+  },
+  {
+    id: 'one-and-only',
+    category: 'Паб с системой самостоятельного налива',
+    partner: 'ONE & ONLY',
+    logo: './logos/one-and-only.webp',
+  },
+  {
+    id: 'probki',
+    category: 'Крафтовое пиво',
+    partner: 'PROБКИ',
+    logo: './logos/probki.webp',
+  },
 ]
