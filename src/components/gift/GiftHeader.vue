@@ -4,6 +4,7 @@ import { computed } from 'vue'
 const props = defineProps<{
   headingId: string
   partner: string
+  category?: string
   logo?: string
   logoFit?: 'cover' | 'contain'
   number: number
@@ -25,6 +26,7 @@ const label = computed(() => String(props.number).padStart(2, '0'))
       />
     </div>
     <div class="head__text">
+      <p v-if="category" class="category">{{ category }}</p>
       <h2 :id="headingId" class="partner">{{ partner }}</h2>
     </div>
     <span class="num" aria-hidden="true">№{{ label }}</span>
@@ -71,6 +73,15 @@ const label = computed(() => String(props.number).padStart(2, '0'))
 .head__text {
   flex: 1;
   min-width: 0;
+}
+.category {
+  margin: 0 0 3px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-4);
 }
 .partner {
   margin: 0;

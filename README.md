@@ -22,6 +22,7 @@ npm run format     # prettier
 ```ts
 {
   id: 'tochka-opory',                 // уникальный, латиницей
+  category: 'Студия пилатес',        // подпись над названием (необязательно)
   partner: 'ТОЧКА ОПОРЫ',
   logo: './logos/tochka-opory.svg',   // public/logos/, круглый; если нет — блок не показывается
   logoFit: 'contain',                 // для svg-знаков на белом фоне (по умолчанию 'cover')

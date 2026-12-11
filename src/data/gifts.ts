@@ -4,6 +4,7 @@ import type { Gift } from '@/types/gift'
 export const gifts: Gift[] = [
   {
     id: 'yunomi',
+    category: 'Паназиатский ресторан',
     partner: 'Юноми',
     logo: './logos/yunomi.webp',
     image: {
@@ -22,6 +23,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'maradi',
+    category: 'Ресторан грузинской кухни',
     partner: 'Маради',
     logo: './logos/maradi.webp',
     image: {
@@ -40,6 +42,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'milana-pizza',
+    category: 'Пицца, роллы, суши',
     partner: 'Милана',
     logo: './logos/milana-pizza.webp',
     image: {
@@ -63,6 +66,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'milana-chefs',
+    category: 'Ресторан',
     partner: 'Милана Шефс',
     logo: './logos/milana-chefs.webp',
     image: {
@@ -83,6 +87,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'keratin-glossy',
+    category: 'Студия кератина',
     partner: 'KERATIN GLOSSY',
     logo: './logos/keratin-glossy.webp',
     offer: 'Авторский уход для волос стоимостью 5 000 ₽ — в подарок',
@@ -101,6 +106,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'mixfit',
+    category: 'Фитнес-клуб',
     partner: 'MIXFIT',
     logo: './logos/mixfit.webp',
     offer: '7 дней фитнеса в подарок',
@@ -123,6 +129,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'colizeum',
+    category: 'Киберспортивный клуб',
     partner: 'COLIZEUM',
     logo: './logos/colizeum.webp',
     offer: '1 час игры бесплатно',
