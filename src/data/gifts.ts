@@ -162,13 +162,15 @@ export const gifts: Gift[] = [
     category: 'Студия осознанного движения',
     partner: 'ТОЧКА ОПОРЫ',
     logo: './logos/tochka-opory.svg',
-    offer: '4 групповые тренировки на реформере в подарок',
-    description: 'При покупке абонемента на 4 групповые тренировки на реформере.',
+    offer: '4 групповые тренировки в подарок',
+    description:
+      'При покупке абонемента на 4 групповые тренировки на реформерах — 4 групповые тренировки на коврике в подарок!',
     addresses: ['г. Раменское, ул. Красноармейская, 25'],
     contacts: {
       phone: '+7 (967) 040-41-24',
-      website: 'https://tochka-opory.studio/',
     },
+    ctaUrl: 'https://o20385.yclients.ru/subscriptions/1930311',
+    ctaLabel: 'Записаться',
   },
   {
     id: 'sletat',
