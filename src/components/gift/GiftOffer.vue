@@ -10,6 +10,8 @@ const props = defineProps<{
 }>()
 
 const offerText = computed(() => (props.offer ? keepTogether(props.offer) : ''))
+const descriptionText = computed(() => (props.description ? keepTogether(props.description) : ''))
+const conditionTexts = computed(() => (props.conditions ?? []).map(keepTogether))
 </script>
 
 <template>
@@ -18,10 +20,10 @@ const offerText = computed(() => (props.offer ? keepTogether(props.offer) : ''))
     <span>{{ offerText }}</span>
   </p>
 
-  <p v-if="description" class="desc">{{ description }}</p>
+  <p v-if="description" class="desc">{{ descriptionText }}</p>
 
-  <ul v-if="conditions?.length" class="conditions">
-    <li v-for="c in conditions" :key="c">{{ c }}</li>
+  <ul v-if="conditionTexts.length" class="conditions">
+    <li v-for="c in conditionTexts" :key="c">{{ c }}</li>
   </ul>
 </template>
 

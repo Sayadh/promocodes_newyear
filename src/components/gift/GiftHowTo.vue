@@ -1,15 +1,20 @@
 <script setup lang="ts">
+import { computed } from 'vue'
+import { keepTogether } from '@/utils/format'
+
 /** «Как воспользоваться»: один пункт — текстом, несколько — нумерованными шагами */
-defineProps<{ steps: string[]; partner: string }>()
+const props = defineProps<{ steps: string[]; partner: string }>()
+
+const items = computed(() => props.steps.map(keepTogether))
 </script>
 
 <template>
   <section class="howto" :aria-label="`Как воспользоваться: ${partner}`">
     <p class="howto__title">Как воспользоваться</p>
-    <ol v-if="steps.length > 1" class="howto__steps">
-      <li v-for="step in steps" :key="step">{{ step }}</li>
+    <ol v-if="items.length > 1" class="howto__steps">
+      <li v-for="step in items" :key="step">{{ step }}</li>
     </ol>
-    <p v-else class="howto__text">{{ steps[0] }}</p>
+    <p v-else class="howto__text">{{ items[0] }}</p>
   </section>
 </template>
 

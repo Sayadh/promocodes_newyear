@@ -19,5 +19,7 @@ describe('keepTogether', () => {
   it('binds thousands and units with NBSP', () => {
     expect(keepTogether('стоимостью 5 000 ₽')).toBe('стоимостью 5 000 ₽')
     expect(keepTogether('Пицца 30 см')).toBe('Пицца 30 см')
+    expect(keepTogether('скидка 500 руб. на счёт')).toBe('скидка 500\u00A0руб. на счёт')
+    expect(keepTogether('500 бонусных рублей')).toBe('500 бонусных рублей')
   })
 })
