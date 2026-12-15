@@ -169,7 +169,7 @@ export const gifts: Gift[] = [
     contacts: {
       phone: '+7 (967) 040-41-24',
     },
-    ctaUrl: 'https://o20385.yclients.ru/subscriptions/1930311',
+    ctaUrl: 'https://o20385.yclients.ru/subscriptions/2193090',
     ctaLabel: 'Записаться',
   },
   {
