@@ -256,7 +256,7 @@ export const gifts: Gift[] = [
   {
     id: 'selfpub',
     category: 'Паб с системой самостоятельного налива',
-    partner: 'Self Pub',
+    partner: 'СЕЛФПАБ',
     logo: './logos/selfpub.webp',
     offer: '500 бонусных рублей в подарок',
     description: 'За пополнение персональной карты СЕЛФПАБа от 500 ₽.',
@@ -284,7 +284,7 @@ export const gifts: Gift[] = [
   {
     id: 'one-and-only',
     category: 'Паб с системой самостоятельного налива',
-    partner: 'One&Only',
+    partner: 'One&Only Self Pub',
     logo: './logos/one-and-only.webp',
     offer: '500 бонусных рублей в подарок',
     description: 'За пополнение карты гостя от 500 ₽ мы начислим тебе ещё 500 бонусных рублей.',
