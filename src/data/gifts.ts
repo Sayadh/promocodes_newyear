@@ -236,7 +236,11 @@ export const gifts: Gift[] = [
     conditions: ['Сертификат действует однократно, один на одного человека'],
     howTo: ['Предъявите скриншот сертификата или просто назовите промокод.'],
     promoCode: 'ПРАЗДНИК',
+    addresses: ['г. Раменское, Северное шоссе, 6'],
     validity: { until: '2027-01-30' },
+    contacts: {
+      website: 'https://localsfriends.menuquickresto.ru',
+    },
   },
   {
     id: 'selfpub',
