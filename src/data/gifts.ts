@@ -299,5 +299,8 @@ export const gifts: Gift[] = [
     howTo: ['Назовите промокод продавцу при покупке.'],
     promoCode: 'НОВЫЙГОД',
     validity: { until: '2027-01-30' },
+    contacts: {
+      website: 'https://probkishop.ru',
+    },
   },
 ]
