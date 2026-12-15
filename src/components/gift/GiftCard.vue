@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import BaseIcon from '@/components/ui/BaseIcon.vue'
 import type { GiftView } from '@/domain/gifts'
+import { vTapHint } from '@/directives/tapHint'
 import { contactLinks } from '@/utils/links'
 import { isExternalUrl } from '@/utils/format'
 import GiftAddresses from './GiftAddresses.vue'
@@ -82,10 +83,11 @@ const hasBottom = computed(
 
         <a
           v-if="cta"
+          v-tap-hint
           :href="cta.href"
           :target="cta.external ? '_blank' : undefined"
           :rel="cta.external ? 'noopener' : undefined"
-          class="cta"
+          class="cta tap-hint"
         >
           {{ cta.label }}
           <BaseIcon name="arrow" :size="16" />

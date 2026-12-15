@@ -2,18 +2,21 @@
 import BaseIcon from '@/components/ui/BaseIcon.vue'
 import type { ContactLink } from '@/utils/links'
 
+import { vTapHint } from '@/directives/tapHint'
+
 defineProps<{ links: ContactLink[] }>()
 </script>
 
 <template>
   <div class="contacts">
     <a
-      v-for="c in links"
+      v-for="(c, i) in links"
       :key="c.key"
+      v-tap-hint="i"
       :href="c.href"
       :target="c.external ? '_blank' : undefined"
       :rel="c.external ? 'noopener' : undefined"
-      class="contact"
+      class="contact tap-hint"
       :aria-label="c.label"
       :title="c.label"
     >

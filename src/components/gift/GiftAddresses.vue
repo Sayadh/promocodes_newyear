@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import BaseIcon from '@/components/ui/BaseIcon.vue'
 import type { GiftAddress } from '@/types/gift'
+import { vTapHint } from '@/directives/tapHint'
 import { mapUrl, telHref } from '@/utils/links'
 
 const VISIBLE = 2
@@ -27,7 +28,7 @@ const hiddenCount = computed(() => Math.max(0, items.value.length - VISIBLE))
         </span>
         <BaseIcon name="arrow" :size="14" class="addr__go" />
       </a>
-      <a v-if="addr.phone" :href="telHref(addr.phone)" class="phone">
+      <a v-if="addr.phone" v-tap-hint :href="telHref(addr.phone)" class="phone tap-hint">
         <BaseIcon name="phone" :size="14" />
         {{ addr.phone }}
       </a>

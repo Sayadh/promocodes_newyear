@@ -1,0 +1,142 @@
+/*
+ * «Золотое пробуждение» кликабельных элементов карточки.
+ *
+ * Когда кнопка появляется на экране (v-tap-hint ставит data-tap="in"),
+ * она «пробуждается»: мягкий pop, расходящееся золотое
+ * кольцо и блик. Затем — спокойное «дыхание»: раз в ~7 с кольцо и блик
+ * проходят по кнопкам волной.
+ *
+ * Использование: class="tap-hint" + v-tap-hint="<порядок в группе>".
+ * Анимируются только псевдоэлементы и transform без fill-mode `forwards`,
+ * поэтому собственные :hover/:active кнопок не ломаются.
+ */
+
+.tap-hint {
+  --tap-delay: calc(0.2s + var(--tap-i, 0) * 0.14s);
+  --tap-ring: rgba(201, 162, 90, 0.55);
+  position: relative;
+  isolation: isolate;
+}
+
+/* блик */
+.tap-hint::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+      110deg,
+      transparent 35%,
+      rgba(255, 244, 214, 0.55) 48%,
+      rgba(255, 244, 214, 0.15) 54%,
+      transparent 62%
+    )
+    no-repeat;
+  background-size: 250% 100%;
+  background-position: 150% 0;
+  opacity: 0;
+}
+
+/* кольцо */
+.tap-hint::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: 0 0 0 0 var(--tap-ring);
+  opacity: 0;
+}
+
+.tap-hint[data-tap='in'] {
+  animation: tap-pop 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) var(--tap-delay) backwards;
+}
+.tap-hint[data-tap='in']::before {
+  animation:
+    tap-sheen 0.9s ease-out calc(var(--tap-delay) + 0.15s) both,
+    tap-sheen-idle 7s ease-in-out calc(var(--tap-delay) + 2.4s) infinite;
+}
+.tap-hint[data-tap='in']::after {
+  animation:
+    tap-ring 1s ease-out var(--tap-delay) both,
+    tap-ring-idle 7s ease-out calc(var(--tap-delay) + 2.4s) infinite;
+}
+
+@keyframes tap-pop {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(0.93);
+  }
+  70% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes tap-ring {
+  0% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 var(--tap-ring);
+  }
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 0 12px rgba(201, 162, 90, 0);
+  }
+}
+
+/* «дыхание»: короткая волна в начале цикла, остальное время — покой */
+@keyframes tap-ring-idle {
+  0% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(201, 162, 90, 0.4);
+  }
+  14%,
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 0 9px rgba(201, 162, 90, 0);
+  }
+}
+
+@keyframes tap-sheen {
+  0% {
+    opacity: 1;
+    background-position: 150% 0;
+  }
+  100% {
+    opacity: 1;
+    background-position: -50% 0;
+  }
+}
+
+@keyframes tap-sheen-idle {
+  0% {
+    opacity: 1;
+    background-position: 150% 0;
+  }
+  12%,
+  100% {
+    opacity: 1;
+    background-position: -50% 0;
+  }
+}
+
+/* у истёкших подарков кнопки не зовут к действию */
+.is-expired .tap-hint,
+.is-expired .tap-hint::before,
+.is-expired .tap-hint::after {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tap-hint,
+  .tap-hint::before,
+  .tap-hint::after {
+    animation: none !important;
+  }
+}

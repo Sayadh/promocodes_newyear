@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { vTapHint } from '@/directives/tapHint'
 import BaseIcon from '@/components/ui/BaseIcon.vue'
 import { useClipboard } from '@/composables/useClipboard'
 import { useToast } from '@/composables/useToast'
@@ -20,7 +21,7 @@ async function onCopy() {
       <span class="promo__label">Промокод</span>
       <span class="promo__code">{{ code }}</span>
     </span>
-    <span class="promo__action">
+    <span v-tap-hint class="promo__action tap-hint">
       <Transition name="swap" mode="out-in">
         <span v-if="copied" key="ok" class="promo__btn"
           ><BaseIcon name="check" :size="16" />Готово</span
@@ -88,7 +89,9 @@ async function onCopy() {
 }
 
 .promo__action {
+  display: inline-flex;
   flex-shrink: 0;
+  border-radius: 12px;
 }
 .promo__btn {
   display: inline-flex;
