@@ -20,7 +20,7 @@ const hiddenCount = computed(() => Math.max(0, items.value.length - VISIBLE))
 <template>
   <ul class="addresses">
     <li v-for="addr in shown" :key="addr.text" class="item" :class="{ 'item--phone': addr.phone }">
-      <a :href="mapUrl(addr.text)" target="_blank" rel="noopener" class="addr">
+      <a :href="addr.mapUrl ?? mapUrl(addr.text)" target="_blank" rel="noopener" class="addr">
         <BaseIcon name="pin" :size="16" class="addr__icon" />
         <span class="addr__text">
           {{ addr.text }}

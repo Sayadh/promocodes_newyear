@@ -318,4 +318,20 @@ export const gifts: Gift[] = [
       website: 'https://probkishop.ru',
     },
   },
+  {
+    id: 'otrazhenie',
+    category: 'Фотостудия',
+    partner: 'Отражение',
+    offer: '−500 ₽ на автопортретную съёмку или аренду зала от часа',
+    howTo: ['Предъявите сертификат администратору перед съёмкой.'],
+    addresses: [
+      {
+        text: 'г. Раменское, ул. Карла Маркса, 5, стр. 3',
+        phone: '+7 (993) 914-41-07',
+        mapUrl: 'https://yandex.ru/maps/org/otrazheniye/223725581910/',
+      },
+    ],
+    ctaUrl: 'https://n2232693.yclients.ru/',
+    ctaLabel: 'Записаться онлайн',
+  },
 ]

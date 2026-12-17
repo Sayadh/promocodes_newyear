@@ -20,6 +20,8 @@ export interface GiftAddress {
   details?: string
   /** Телефон конкретного филиала */
   phone?: string
+  /** Точная ссылка на карточку организации на карте (иначе — поиск по text) */
+  mapUrl?: string
 }
 
 export interface GiftImage {
