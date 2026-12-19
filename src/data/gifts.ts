@@ -211,6 +211,8 @@ export const gifts: Gift[] = [
     partner: 'HATE HATS',
     logo: './logos/hate-hats.webp',
     offer: 'Скидка 1000 ₽ на первое посещение',
+    ctaUrl: 'https://drug.hatehats.pr24.ru/ny2027',
+    ctaLabel: 'Записаться онлайн',
   },
   {
     id: 'atmosfera',
@@ -235,9 +237,9 @@ export const gifts: Gift[] = [
     category: 'Автосалон',
     partner: 'Авангард Моторс',
     logo: './logos/avangard-motors.webp',
-    offer: '−15% на автосервис и от 100 000 ₽ на новый автомобиль',
+    offer: '−20% на автосервис и от 100 000 ₽ на новый автомобиль',
     description:
-      'Скидка 15% на первое посещение автосервиса и скидка от 100 000 ₽ на покупку нового автомобиля для участников розыгрыша.',
+      'Скидка 20% на первое посещение автосервиса и скидка от 100 000 ₽ на покупку нового автомобиля для участников розыгрыша.',
     howTo: ['Предоставьте скриншот сертификата администратору.'],
     addresses: [{ text: 'с. Быково, ул. Шоссейная, 297', phone: '+7 (499) 707-09-79' }],
     validity: { days: 90 },
@@ -328,6 +330,7 @@ export const gifts: Gift[] = [
     id: 'otrazhenie',
     category: 'Фотостудия',
     partner: 'Отражение',
+    logo: './logos/otrazhenie.webp',
     offer: '−500 ₽ на автопортретную съёмку или аренду зала от часа',
     howTo: ['Предъявите сертификат администратору перед съёмкой.'],
     addresses: [
@@ -337,6 +340,9 @@ export const gifts: Gift[] = [
         mapUrl: 'https://yandex.ru/maps/org/otrazheniye/223725581910/',
       },
     ],
+    contacts: {
+      instagram: 'https://www.instagram.com/photo.otrazhenie/',
+    },
     ctaUrl: 'https://n2232693.yclients.ru/',
     ctaLabel: 'Записаться онлайн',
   },
