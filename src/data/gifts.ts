@@ -114,6 +114,12 @@ export const gifts: Gift[] = [
     category: 'Фитнес-клуб',
     partner: 'MIXFIT',
     logo: './logos/mixfit.webp',
+    image: {
+      src: './images/mixfit.webp',
+      alt: 'MIXFIT — неделя гостевого фитнеса',
+      width: 1600,
+      height: 788,
+    },
     offer: '7 дней фитнеса в подарок',
     description: 'Самое время начать или вернуться к тренировкам!',
     conditions: ['Для тех, кто ещё ни разу не посещал наши клубы или давно не тренировался у нас'],
@@ -137,6 +143,12 @@ export const gifts: Gift[] = [
     category: 'Киберспортивный клуб',
     partner: 'COLIZEUM',
     logo: './logos/colizeum.webp',
+    image: {
+      src: './images/colizeum.webp',
+      alt: 'COLIZEUM — сертификат на 1 час игры бесплатно',
+      width: 1600,
+      height: 901,
+    },
     offer: '1 час игры бесплатно',
     description: 'В зоне «Стандарт».',
     howTo: ['Предъяви этот купон администратору клуба COLIZEUM'],
@@ -147,6 +159,12 @@ export const gifts: Gift[] = [
     category: 'Мафия с падающими стульями',
     partner: 'РамМафия',
     logo: './logos/rammafia.webp',
+    image: {
+      src: './images/rammafia.webp',
+      alt: 'РамМафия — сертификат на игру в мафию с падающими стульями',
+      width: 1458,
+      height: 1068,
+    },
     offer: 'Бесплатная игра для команды до 12 человек',
     description: 'Сертификат на игру в мафию с падающими стульями.',
     howTo: ['Забронируйте игру по указанному номеру. Для компании до 12 человек — игра в подарок!'],
@@ -162,6 +180,12 @@ export const gifts: Gift[] = [
     category: 'Студия осознанного движения',
     partner: 'ТОЧКА ОПОРЫ',
     logo: './logos/tochka-opory.svg',
+    image: {
+      src: './images/tochka-opory.webp',
+      alt: 'ТОЧКА ОПОРЫ — ещё 4 групповые тренировки на коврике в подарок',
+      width: 1600,
+      height: 900,
+    },
     offer: '4 групповые тренировки в подарок',
     description:
       'При покупке абонемента на 4 групповые тренировки на реформерах — 4 групповые тренировки на коврике в подарок!',
@@ -174,8 +198,15 @@ export const gifts: Gift[] = [
   },
   {
     id: 'sletat',
+    category: 'Туристическое агентство',
     partner: 'Слетать.ру',
     logo: './logos/sletat.webp',
+    image: {
+      src: './images/sletat.webp',
+      alt: 'Слетать.ру на Крымской — дарим 5000 рублей на поездку к морю',
+      width: 1600,
+      height: 798,
+    },
     offer: 'Скидка до 5 000 ₽ на путешествие',
     description: 'Туристическое агентство дарит участникам розыгрыша скидку на путешествие!',
     conditions: ['Скидка до 5 000 ₽, но не более 3% от стоимости тура', 'Купоны не суммируются'],
@@ -188,8 +219,15 @@ export const gifts: Gift[] = [
   },
   {
     id: 'cvetodivo',
+    category: 'Цветочный магазин',
     partner: 'Цветодиво',
     logo: './logos/cvetodivo.webp',
+    image: {
+      src: './images/cvetodivo.webp',
+      alt: 'Цветодиво — скидка 10% на букеты и цветы',
+      width: 1346,
+      height: 1168,
+    },
     offer: 'Скидка 10% на букеты и цветы',
     description: 'Цветочный магазин дарит всем участникам розыгрыша скидку на букеты и цветы.',
     addresses: [
