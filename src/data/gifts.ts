@@ -95,6 +95,12 @@ export const gifts: Gift[] = [
     category: 'Студия кератина',
     partner: 'KERATIN GLOSSY',
     logo: './logos/keratin-glossy.webp',
+    image: {
+      src: './images/keratin-glossy.webp',
+      alt: 'KERATIN GLOSSY — сертификат на авторский уход для волос стоимостью 5 000 ₽ в подарок',
+      width: 1600,
+      height: 900,
+    },
     offer: 'Авторский уход для волос стоимостью 5 000 ₽ — в подарок',
     description: 'При записи на кератиновое выпрямление или окрашивание волос.',
     conditions: [
