@@ -240,6 +240,12 @@ export const gifts: Gift[] = [
     category: 'Салон красоты',
     partner: 'АТМОСФЕРА',
     logo: './logos/atmosfera.webp',
+    image: {
+      src: './images/atmosfera.webp',
+      alt: 'АТМОСФЕРА — скидка 15% на первое посещение',
+      width: 1600,
+      height: 725,
+    },
     offer: '−15% на первый визит и 500 ₽ на массаж',
     description: 'Скидка 15% на первый визит и 500 ₽ на массаж — для всех участников розыгрыша.',
     conditions: ['Приз действует 90 дней с момента получения'],
@@ -270,6 +276,12 @@ export const gifts: Gift[] = [
     category: 'Кофейня',
     partner: 'ЛОКАЛС',
     logo: './logos/locals.webp',
+    image: {
+      src: './images/locals.webp',
+      alt: 'ЛОКАЛС — сертификат на 500 ₽ по промокоду ПРАЗДНИК',
+      width: 1600,
+      height: 1130,
+    },
     offer: '500 ₽ в подарок',
     description:
       'При заказе от 2 500 ₽ назовите промокод ПРАЗДНИК и используйте сертификат номиналом 500 ₽ при оплате.',
@@ -337,6 +349,12 @@ export const gifts: Gift[] = [
     category: 'Крафтовое пиво',
     partner: 'PROБКИ',
     logo: './logos/probki.webp',
+    image: {
+      src: './images/probki.webp',
+      alt: '#PROБКИ — скидка 15% по промокоду НОВЫЙГОД',
+      width: 1600,
+      height: 1067,
+    },
     offer: '15% выгоды на покупку',
     description:
       'Новогодний подарок от #PROБКИ! Получите 15% выгоды на покупку по промокоду НОВЫЙГОД.',
@@ -352,6 +370,12 @@ export const gifts: Gift[] = [
     category: 'Фотостудия',
     partner: 'Отражение',
     logo: './logos/otrazhenie.webp',
+    image: {
+      src: './images/otrazhenie.webp',
+      alt: 'Фотостудия «Отражение» — новогодняя локация',
+      width: 1200,
+      height: 1500,
+    },
     offer: '−500 ₽ на автопортретную съёмку или аренду зала от часа',
     howTo: ['Предъявите сертификат администратору перед съёмкой.'],
     addresses: [
