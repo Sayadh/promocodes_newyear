@@ -465,6 +465,7 @@ export const gifts: Gift[] = [
     id: 'svoi-blizko',
     category: 'Барбершоп',
     partner: 'СВОИ БЛИЗКО',
+    logo: './logos/svoi-blizko.webp',
     image: {
       src: './images/svoi-blizko.webp',
       alt: 'СВОИ БЛИЗКО — мужская стрижка 690 ₽',
