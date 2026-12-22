@@ -225,6 +225,12 @@ export const gifts: Gift[] = [
     category: 'Барбершоп',
     partner: 'HATE HATS',
     logo: './logos/hate-hats.webp',
+    image: {
+      src: './images/hate-hats.webp',
+      alt: 'HATE HATS — 1000 ₽ на первое посещение',
+      width: 1600,
+      height: 725,
+    },
     offer: 'Скидка 1000 ₽ на первое посещение',
     ctaUrl: 'https://drug.hatehats.pr24.ru/ny2027',
     ctaLabel: 'Записаться онлайн',
