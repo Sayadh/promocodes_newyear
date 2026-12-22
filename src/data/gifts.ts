@@ -19,6 +19,7 @@ export const gifts: Gift[] = [
     howTo: ['Предъявите сертификат официанту при оформлении заказа.'],
     addresses: ['Карла Маркса, 7'],
     contacts: {
+      instagram: 'https://www.instagram.com/yunomi.rest/',
       phone: '+7 (495) 445-04-05',
       website: 'https://yunomi.rest/',
     },
@@ -40,6 +41,7 @@ export const gifts: Gift[] = [
     howTo: ['Предъявите сертификат официанту при оформлении заказа.'],
     addresses: ['Михалевича, 72'],
     contacts: {
+      instagram: 'https://www.instagram.com/maradi_rest/',
       phone: '+7 (495) 646-11-22',
       website: 'https://rest.maradi.ru',
     },
@@ -62,6 +64,7 @@ export const gifts: Gift[] = [
     ],
     promoCode: 'СНЕЖИНКА',
     contacts: {
+      instagram: 'https://www.instagram.com/milana.ramenskoe/',
       phone: '+7 (495) 161-86-68',
       website: 'https://pizza-milana.ru/',
     },
@@ -86,6 +89,7 @@ export const gifts: Gift[] = [
     addresses: ['г. Раменское, ул. Лучистая, 10', 'г. Раменское, ул. Чугунова, 43А'],
     validity: { until: '2027-02-13' },
     contacts: {
+      instagram: 'https://www.instagram.com/milana.chefs.ramenskoe/',
       phone: '+7 (495) 161-09-99',
       website: 'milana-chefs.ru',
     },
@@ -110,6 +114,7 @@ export const gifts: Gift[] = [
     addresses: ['Раменское, Северное шоссе, 14', 'Жуковский, ул. Гудкова, 22'],
     validity: { days: 60 },
     contacts: {
+      instagram: 'https://www.instagram.com/keratin_glossy/',
       phone: '+7 977 697-06-02',
     },
     ctaUrl: 'https://dikidi.net/g178928',
@@ -143,6 +148,9 @@ export const gifts: Gift[] = [
       },
     ],
     validity: { days: 60 },
+    contacts: {
+      instagram: 'https://www.instagram.com/mixfit_rama/',
+    },
   },
   {
     id: 'colizeum',
@@ -159,6 +167,9 @@ export const gifts: Gift[] = [
     description: 'В зоне «Стандарт».',
     howTo: ['Предъяви этот купон администратору клуба COLIZEUM'],
     addresses: ['г. Раменское, ул. Советская, 2А'],
+    contacts: {
+      instagram: 'https://www.instagram.com/colizeum_ramenskoe/',
+    },
   },
   {
     id: 'rammafia',
@@ -176,6 +187,7 @@ export const gifts: Gift[] = [
     howTo: ['Забронируйте игру по указанному номеру. Для компании до 12 человек — игра в подарок!'],
     addresses: [{ text: 'г. Раменское, ул. Стахановская, 45', phone: '+7 (929) 662-75-16' }],
     contacts: {
+      instagram: 'https://www.instagram.com/rammafia_/',
       telegram: 'https://t.me/rammafia',
     },
     ctaUrl: 'tel:+79296627516',
@@ -197,6 +209,7 @@ export const gifts: Gift[] = [
       'При покупке абонемента на 4 групповые тренировки на реформерах — 4 групповые тренировки на коврике в подарок!',
     addresses: ['г. Раменское, ул. Красноармейская, 25'],
     contacts: {
+      instagram: 'https://www.instagram.com/tochka_opory_studio/',
       phone: '+7 (967) 040-41-24',
     },
     ctaUrl: 'https://o20385.yclients.ru/subscriptions/2193090',
@@ -220,6 +233,7 @@ export const gifts: Gift[] = [
     addresses: [{ text: 'г. Раменское, ул. Крымская, 4/21', phone: '+7 (993) 600-43-09' }],
     validity: { until: '2027-03-01' },
     contacts: {
+      instagram: 'https://www.instagram.com/quokka_tour/',
       website: 'kiratour.ru',
     },
   },
@@ -242,6 +256,7 @@ export const gifts: Gift[] = [
     ],
     validity: { until: '2027-02-28' },
     contacts: {
+      instagram: 'https://www.instagram.com/cvetodivo/',
       phone: '+7 (910) 419-19-63',
       website: 'cvetodivo.ru',
     },
@@ -267,6 +282,9 @@ export const gifts: Gift[] = [
         phone: '+7 (968) 800-83-73',
       },
     ],
+    contacts: {
+      instagram: 'https://www.instagram.com/yoga_ramenskoe/',
+    },
     ctaUrl: 'https://yogaramenskoe.ru/page466196009.html',
     ctaLabel: 'Записаться на занятие',
   },
@@ -294,6 +312,9 @@ export const gifts: Gift[] = [
       { text: 'г. Раменское, ул. Крымская, 12', phone: '+7 (926) 276-26-26' },
       { text: 'г. Жуковский, ул. Солнечная, 12', phone: '+7 (926) 227-09-02' },
     ],
+    contacts: {
+      instagram: 'https://www.instagram.com/barbershop_hatehats/',
+    },
     ctaUrl: 'https://drug.hatehats.pr24.ru/ny2027',
     ctaLabel: 'Записаться онлайн',
   },
@@ -318,6 +339,9 @@ export const gifts: Gift[] = [
     promoCode: 'БАУНТИ',
     addresses: ['г. Раменское, Северное шоссе, 24'],
     validity: { days: 90 },
+    contacts: {
+      instagram: 'https://www.instagram.com/atmosfera.ram/',
+    },
     ctaUrl: 'https://ram-atmosfera.ru/priz',
     ctaLabel: 'Оставить заявку',
   },
@@ -338,6 +362,9 @@ export const gifts: Gift[] = [
     howTo: ['Предоставьте скриншот сертификата администратору.'],
     addresses: [{ text: 'с. Быково, ул. Шоссейная, 297', phone: '+7 (499) 707-09-79' }],
     validity: { days: 90 },
+    contacts: {
+      instagram: 'https://www.instagram.com/avangard_motors_/',
+    },
   },
   {
     id: 'locals',
@@ -359,6 +386,7 @@ export const gifts: Gift[] = [
     addresses: ['г. Раменское, Северное шоссе, 6'],
     validity: { until: '2027-01-30' },
     contacts: {
+      instagram: 'https://www.instagram.com/locals_friends/',
       website: 'https://localsfriends.menuquickresto.ru',
     },
   },
@@ -396,6 +424,9 @@ export const gifts: Gift[] = [
       },
     ],
     validity: { until: '2027-01-31' },
+    contacts: {
+      instagram: 'https://www.instagram.com/selfpub.zhuk/',
+    },
   },
   {
     id: 'one-and-only',
@@ -425,6 +456,9 @@ export const gifts: Gift[] = [
     promoCode: 'ОНЛИ500',
     addresses: [{ text: 'г. Раменское, Северное шоссе, 2', phone: '+7 (925) 711-29-89' }],
     validity: { until: '2027-01-31' },
+    contacts: {
+      instagram: 'https://www.instagram.com/oneonly_pub/',
+    },
   },
   {
     id: 'probki',
@@ -444,6 +478,7 @@ export const gifts: Gift[] = [
     promoCode: 'НОВЫЙГОД',
     validity: { until: '2027-01-30' },
     contacts: {
+      instagram: 'https://www.instagram.com/probki_beer/',
       website: 'https://probkishop.ru',
     },
   },
