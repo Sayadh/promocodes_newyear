@@ -61,10 +61,9 @@ export const gifts: Gift[] = [
     logo: './logos/otrazhenie.webp',
     image: {
       src: './images/otrazhenie.webp',
-      alt: 'Фотостудия «Отражение» — новогодняя локация',
-      width: 1200,
-      height: 1500,
-      preview: { aspectRatio: '4 / 3', position: '50% 40%' },
+      alt: 'Отражение — фотостудия, автопортретная, макияж',
+      width: 1600,
+      height: 715,
     },
     offer: '−500 ₽ на автопортретную съёмку или аренду зала от часа',
     howTo: ['Предъявите сертификат администратору перед съёмкой.'],
