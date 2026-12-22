@@ -21,5 +21,7 @@ export const keepTogether = (text: string): string =>
   text
     .replace(/(\d)\s+(?=\d{3}\b)/g, `$1${NBSP}`)
     .replace(/\s+(₽|%|руб\.?(?![а-яё])|см(?![а-яё]))/gi, `${NBSP}$1`)
+    // тире не должно начинать строку
+    .replace(/\s+—/g, `${NBSP}—`)
 
 export const isExternalUrl = (url: string): boolean => /^https?:\/\//i.test(url)

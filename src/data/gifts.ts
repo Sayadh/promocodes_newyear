@@ -461,4 +461,25 @@ export const gifts: Gift[] = [
     ctaUrl: 'https://n2232693.yclients.ru/',
     ctaLabel: 'Записаться онлайн',
   },
+  {
+    id: 'svoi-blizko',
+    category: 'Барбершоп',
+    partner: 'СВОИ БЛИЗКО',
+    image: {
+      src: './images/svoi-blizko.webp',
+      alt: 'СВОИ БЛИЗКО — мужская стрижка 690 ₽',
+      width: 1600,
+      height: 725,
+    },
+    offer: 'Мужская стрижка — всего 690 ₽',
+    description: 'Стиль доступен каждому! Качественная стрижка без переплат.',
+    conditions: ['Предложение доступно всем клиентам'],
+    howTo: ['Переходите по ссылке и записывайтесь на стрижку.'],
+    addresses: ['г. Раменское, Северное шоссе, 50'],
+    contacts: {
+      instagram: 'https://www.instagram.com/svoi.blizko_barbershop/',
+    },
+    ctaUrl: 'https://n2966080.yclients.ru/',
+    ctaLabel: 'Записаться онлайн',
+  },
 ]

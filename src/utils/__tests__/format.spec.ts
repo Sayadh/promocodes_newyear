@@ -22,4 +22,10 @@ describe('keepTogether', () => {
     expect(keepTogether('скидка 500 руб. на счёт')).toBe('скидка 500\u00A0руб. на счёт')
     expect(keepTogether('500 бонусных рублей')).toBe('500 бонусных рублей')
   })
+
+  it('keeps an em dash attached to the previous word', () => {
+    expect(keepTogether('Мужская стрижка — всего 690 ₽')).toBe(
+      'Мужская стрижка\u00A0— всего 690\u00A0₽',
+    )
+  })
 })
