@@ -32,6 +32,16 @@ export interface GiftImage {
   height: number
   /** Подпись под картинкой в полноэкранном режиме */
   caption?: string
+  /**
+   * Кадрирование превью в карточке (полноэкранный режим всегда показывает картинку целиком).
+   * aspectRatio — CSS-значение ('4 / 3'), position — object-position ('50% 60%').
+   */
+  preview?: GiftImagePreview
+}
+
+export interface GiftImagePreview {
+  aspectRatio: string
+  position?: string
 }
 
 export interface Gift {

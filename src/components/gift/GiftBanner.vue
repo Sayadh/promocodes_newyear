@@ -20,6 +20,13 @@ const lightbox = useLightbox()
       :alt="image.alt"
       :width="image.width"
       :height="image.height"
+      :class="{ 'is-cropped': image.preview }"
+      :style="
+        image.preview && {
+          aspectRatio: image.preview.aspectRatio,
+          objectPosition: image.preview.position ?? 'center',
+        }
+      "
       loading="lazy"
       decoding="async"
     />
@@ -50,6 +57,9 @@ const lightbox = useLightbox()
   object-fit: cover;
   object-position: center top;
   transition: transform 0.8s var(--ease);
+}
+.banner img.is-cropped {
+  max-height: none;
 }
 .banner__hint {
   position: absolute;

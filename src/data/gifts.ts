@@ -207,6 +207,12 @@ export const gifts: Gift[] = [
     category: 'Студия йоги',
     partner: 'КОРИАНДР',
     logo: './logos/koriandr.webp',
+    image: {
+      src: './images/koriandr.webp',
+      alt: 'КОРИАНДР — пробное занятие в подарок',
+      width: 1600,
+      height: 725,
+    },
     offer: 'Первое пробное занятие — в подарок',
     description:
       'Студия йоги «Кориандр» подготовила специальное предложение для участников. Пусть этот Новый год станет началом полезных привычек и приятных перемен!',
@@ -264,6 +270,12 @@ export const gifts: Gift[] = [
     category: 'Автосалон',
     partner: 'Авангард Моторс',
     logo: './logos/avangard-motors.webp',
+    image: {
+      src: './images/avangard-motors.webp',
+      alt: 'Авангард Моторс — скидка на автосервис и от 100 000 ₽ на новый автомобиль',
+      width: 1600,
+      height: 900,
+    },
     offer: '−20% на автосервис и от 100 000 ₽ на новый автомобиль',
     description:
       'Скидка 20% на первое посещение автосервиса и скидка от 100 000 ₽ на покупку нового автомобиля для участников розыгрыша.',
@@ -299,6 +311,13 @@ export const gifts: Gift[] = [
     category: 'Паб с системой самостоятельного налива',
     partner: 'СЕЛФПАБ',
     logo: './logos/selfpub.webp',
+    image: {
+      src: './images/selfpub.webp',
+      alt: 'СЕЛФПАБ — подарочный сертификат на 500 бонусных рублей, промокод СЕЛФ500',
+      width: 1200,
+      height: 1500,
+      preview: { aspectRatio: '3 / 2', position: '50% 58%' },
+    },
     offer: '500 бонусных рублей в подарок',
     description: 'За пополнение персональной карты СЕЛФПАБа от 500 ₽.',
     conditions: [
@@ -327,6 +346,13 @@ export const gifts: Gift[] = [
     category: 'Паб с системой самостоятельного налива',
     partner: 'One&Only Self Pub',
     logo: './logos/one-and-only.webp',
+    image: {
+      src: './images/one-and-only.webp',
+      alt: 'One&Only Self Pub — подарочный сертификат на 500 бонусных рублей, промокод ОНЛИ500',
+      width: 1200,
+      height: 1500,
+      preview: { aspectRatio: '3 / 2', position: '50% 58%' },
+    },
     offer: '500 бонусных рублей в подарок',
     description: 'За пополнение карты гостя от 500 ₽ мы начислим тебе ещё 500 бонусных рублей.',
     conditions: [
