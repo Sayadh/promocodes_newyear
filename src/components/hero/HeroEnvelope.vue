@@ -538,10 +538,6 @@ onBeforeUnmount(() => timers.forEach(clearTimeout))
     seal-press 0.4s 0.62s ease-in-out;
   -webkit-tap-highlight-color: transparent;
 }
-.seal:focus-visible {
-  outline-offset: 4px;
-  border-radius: 50%;
-}
 .seal__wax {
   position: absolute;
   inset: 0;

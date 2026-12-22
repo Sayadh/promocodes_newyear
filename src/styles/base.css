@@ -61,10 +61,11 @@ button {
   color: inherit;
 }
 
-:focus-visible {
-  outline: 2px solid var(--gold-2);
-  outline-offset: 3px;
-  border-radius: 6px;
+/* без обводки фокуса на всех элементах (кнопки, ссылки, картинки) */
+*,
+*:focus,
+*:focus-visible {
+  outline: none;
 }
 
 .sr-only {
