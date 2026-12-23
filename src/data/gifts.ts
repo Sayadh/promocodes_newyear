@@ -376,7 +376,7 @@ export const gifts: Gift[] = [
     logo: './logos/avangard-motors.webp',
     image: {
       src: './images/avangard-motors.webp',
-      alt: 'Авангард Моторс — скидка на автосервис и от 100 000 ₽ на новый автомобиль',
+      alt: 'Авангард Моторс — скидка 20% на первое посещение автосервиса и от 100 000 ₽ на новый автомобиль',
       width: 1600,
       height: 900,
     },
